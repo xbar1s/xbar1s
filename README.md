@@ -14,18 +14,3 @@
 
 ## Projects
 
-### FPSManager
-
-<img src="https://github.com/xbar1s/FPSManager-Setup/blob/main/app.png?raw=true" alt="FPSManager" width="300"/>
-
-🚀 Modern Mod Desteği Oyunlarınıza saniyeler içinde DLSS, FSR4 ve Frame Generation modlarını entegre edin.
-
-🎯 Otomatik Kütüphane Tespiti Bilgisayarınızdaki Steam veya diğer platformlara ait oyunları otomatik tarar ve listeler. Manuel olarak da oyun ekleyebilirsiniz.
-
-🔄 Akıllı Otomatik Güncelleme Kurduğunuz modların ve FPSManager'ın kendisinin daima en son sürümde kaldığından emin olun. Gerekli DLL dosyaları otomatik çekilir.
-
-🎨 Şık ve Hızlı Arayüz Karmaşık ayarlara ve uzun kurulum adımlarına son. Akıcı tasarımı sayesinde herkes için kolay kullanım sunar.
-
-[View Project](https://github.com/xbar1s/FPSManager-Setup)
-
----
